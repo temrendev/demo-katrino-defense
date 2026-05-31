@@ -1,0 +1,14 @@
+<svg width="640" height="80" viewBox="0 0 640 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_150_2)">
+<path d="M134.225 0H640V80H0L134.225 0Z" fill="white"/>
+<rect x="320" y="76" width="96" height="4" fill="#222222"/>
+<rect x="172" width="300" height="8" fill="#222222"/>
+<rect x="-5.65685" width="56" height="56" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 630.343 75.7107)" stroke="#222222" stroke-width="8"/>
+<rect x="-5.65685" width="56" height="56" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 584.632 -3.74518)" stroke="#222222" stroke-width="8"/>
+</g>
+<defs>
+<clipPath id="clip0_150_2">
+<rect width="640" height="80" fill="white" transform="matrix(-1 0 0 1 640 0)"/>
+</clipPath>
+</defs>
+</svg>
